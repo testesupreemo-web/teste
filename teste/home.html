@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Controle - Home</title>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 50%, #f0f0f0 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 900px;
+        }
+
+        .header {
+            margin-bottom: 60px;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            font-weight: 900;
+            color: #000;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 30px;
+            border: 2px solid #e0e0e0;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            background: #fafafa;
+            border-color: #999;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .menu-card.active {
+            background: #000;
+            color: white;
+            border-color: #000;
+        }
+
+        .menu-card.active:hover {
+            background: #222;
+        }
+
+        .menu-icon {
+            font-size: 60px;
+        }
+
+        .menu-title {
+            font-size: 1.5em;
+            font-weight: 800;
+            margin: 0;
+        }
+
+        .menu-description {
+            font-size: 0.95em;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .menu-card.active .menu-description {
+            color: #ccc;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-size: 0.75em;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+
+        .footer {
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5em; }
+            .subtitle { font-size: 1em; }
+            .menu-grid { grid-template-columns: 1fr; }
+            .menu-card { padding: 40px 20px; }
+            .menu-icon { font-size: 50px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">📋</div>
+            <h1>Super Controle</h1>
+            <p class="subtitle">Sua Plataforma Integrada de Gestão</p>
+        </div>
+
+        <div class="menu-grid">
+            <a href="index.html" class="menu-card active">
+                <div class="menu-icon">📊</div>
+                <h3 class="menu-title">Pendências O.S</h3>
+                <p class="menu-description">Gerenciamento completo de ordens de serviço</p>
+                <span class="badge">Principal</span>
+            </a>
+
+            <a href="dashboard.html" class="menu-card">
+                <div class="menu-icon">🏠</div>
+                <h3 class="menu-title">Dashboard</h3>
+                <p class="menu-description">Visão geral e módulos em desenvolvimento</p>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Super Controle • Versão Beta • Todos os direitos reservados</p>
+        </div>
+    </div>
+</body>
+</html>
